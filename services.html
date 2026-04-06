@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Browse EcoNest's full range of sustainable, eco-friendly home products." />
+  <title>EcoNest | Products &amp; Services</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .product-category { margin-bottom: 50px; }
+    .product-category h3 {
+      font-size: 22px;
+      color: #2d6a4f;
+      border-bottom: 2px solid #b7e4c7;
+      padding-bottom: 8px;
+      margin-bottom: 20px;
+    }
+    .product-card {
+      background: #fff;
+      border: 1px solid #d8f3dc;
+      border-radius: 10px;
+      padding: 20px;
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+      margin-bottom: 16px;
+      box-shadow: 0 1px 5px rgba(45,106,79,0.07);
+      transition: transform 0.2s;
+    }
+    .product-card:hover { transform: translateX(4px); }
+    .product-icon {
+      font-size: 40px;
+      flex-shrink: 0;
+      width: 60px;
+      text-align: center;
+    }
+    .product-info h4 { color: #1b4332; margin-bottom: 5px; font-size: 17px; }
+    .product-info p { font-size: 14px; margin-bottom: 8px; }
+    .product-price {
+      display: inline-block;
+      background: #d8f3dc;
+      color: #1b4332;
+      padding: 3px 12px;
+      border-radius: 20px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+    .badge {
+      display: inline-block;
+      background: #52b788;
+      color: #fff;
+      padding: 2px 10px;
+      border-radius: 20px;
+      font-size: 12px;
+      margin-left: 8px;
+    }
+    .services-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 16px;
+    }
+    .service-item {
+      background: #fff;
+      border-left: 4px solid #52b788;
+      padding: 14px 18px;
+      border-radius: 0 8px 8px 0;
+    }
+    .service-item h4 { color: #1b4332; margin-bottom: 4px; }
+    .service-item p { font-size: 14px; margin: 0; }
+    @media (max-width: 600px) {
+      .services-list { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="logo">Eco<span>Nest</span></a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html" class="active">Products</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section>
+      <h2>Our Products</h2>
+      <p>All prices shown are dummy/illustrative values only. EcoNest offers over 150 eco-friendly products across five major categories. Every item is vetted for sustainability, durability, and value.</p>
+    </section>
+
+    <!-- KITCHEN -->
+    <div class="product-category">
+      <h3>🍽️ Kitchen &amp; Dining</h3>
+      <div class="product-card">
+        <div class="product-icon">🧴</div>
+        <div class="product-info">
+          <h4>Beeswax Food Wrap (3-pack) <span class="badge">Bestseller</span></h4>
+          <p>Replace plastic cling film with these reusable, washable, and compostable food wraps made from organic cotton coated with beeswax.</p>
+          <span class="product-price">₹499</span>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-icon">🥤</div>
+        <div class="product-info">
+          <h4>Stainless Steel Straw Set</h4>
+          <p>A set of 6 reusable stainless steel straws with a cleaning brush and a cotton pouch. Dishwasher safe and rust-resistant.</p>
+          <span class="product-price">₹249</span>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-icon">🛒</div>
+        <div class="product-info">
+          <h4>Organic Cotton Produce Bags (5-pack)</h4>
+          <p>Breathable, reusable mesh bags for carrying fruits and vegetables. Replaces single-use plastic produce bags.</p>
+          <span class="product-price">₹349</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- PERSONAL CARE -->
+    <div class="product-category">
+      <h3>🌸 Personal Care</h3>
+      <div class="product-card">
+        <div class="product-icon">🪥</div>
+        <div class="product-info">
+          <h4>Bamboo Toothbrush Set (4-pack)</h4>
+          <p>Biodegradable bamboo handles with BPA-free nylon bristles. A simple swap that keeps thousands of plastic brushes out of landfills.</p>
+          <span class="product-price">₹299</span>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-icon">🧼</div>
+        <div class="product-info">
+          <h4>Zero-Waste Shampoo Bar <span class="badge">New</span></h4>
+          <p>One bar equals 2-3 bottles of shampoo. Sulfate-free, paraben-free, and packaged in recycled paper.</p>
+          <span class="product-price">₹399</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- LIGHTING -->
+    <div class="product-category">
+      <h3>💡 Lighting &amp; Energy</h3>
+      <div class="product-card">
+        <div class="product-icon">☀️</div>
+        <div class="product-info">
+          <h4>Solar Garden Lantern</h4>
+          <p>Charges via sunlight during the day and provides up to 8 hours of warm LED lighting at night. No batteries or wiring needed.</p>
+          <span class="product-price">₹799</span>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-icon">🔋</div>
+        <div class="product-info">
+          <h4>Rechargeable LED Desk Lamp</h4>
+          <p>USB-rechargeable with 3 brightness settings and a built-in timer. Made from recycled aluminium and plastic.</p>
+          <span class="product-price">₹1,199</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- OUR SERVICES -->
+    <section>
+      <h2>Our Services</h2>
+      <p>Beyond products, EcoNest provides a range of services to help individuals and organizations adopt sustainable practices:</p>
+      <div class="services-list">
+        <div class="service-item">
+          <h4>Green Home Audit</h4>
+          <p>Our experts assess your home and suggest eco-friendly upgrades tailored to your lifestyle and budget.</p>
+        </div>
+        <div class="service-item">
+          <h4>Corporate Sustainability Workshop</h4>
+          <p>Interactive workshops for businesses wanting to reduce their carbon footprint and adopt green office practices.</p>
+        </div>
+        <div class="service-item">
+          <h4>Subscription Box</h4>
+          <p>Monthly curated box of 4–6 eco-friendly products delivered to your door. Customizable by category.</p>
+        </div>
+        <div class="service-item">
+          <h4>Recycling Pickup</h4>
+          <p>Schedule a pickup of old electronics, packaging, and hard-to-recycle materials from your home.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPARISON TABLE -->
+    <section>
+      <h2>Our Products vs. Conventional Alternatives</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>EcoNest Products</th>
+            <th>Conventional Products</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Material</td><td>Natural / recycled</td><td>Virgin plastic / synthetic</td></tr>
+          <tr><td>Packaging</td><td>Recyclable / compostable</td><td>Single-use plastic</td></tr>
+          <tr><td>Lifespan</td><td>2–5 years average</td><td>Disposable / short-term</td></tr>
+          <tr><td>Carbon Impact</td><td>Low / offset</td><td>High</td></tr>
+          <tr><td>Price Range</td><td>₹200 – ₹1,500</td><td>₹50 – ₹500</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-social">
+      <a href="#">Facebook</a>
+      <a href="#">Instagram</a>
+      <a href="#">Twitter</a>
+      <a href="#">YouTube</a>
+    </div>
+    <p>&copy; 2026 EcoNest. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

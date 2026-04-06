@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="EcoNest photo gallery - sustainable living inspiration, products, and our green community." />
+  <title>EcoNest | Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .gallery-filters {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+    .filter-btn {
+      padding: 7px 18px;
+      border: 1.5px solid #2d6a4f;
+      border-radius: 20px;
+      background: transparent;
+      color: #2d6a4f;
+      font-size: 14px;
+      cursor: pointer;
+      transition: background 0.2s, color 0.2s;
+    }
+    .filter-btn.active, .filter-btn:hover {
+      background: #2d6a4f;
+      color: #fff;
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .gallery-item {
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid #d8f3dc;
+      box-shadow: 0 2px 8px rgba(45,106,79,0.08);
+      transition: transform 0.2s;
+    }
+    .gallery-item:hover { transform: scale(1.02); }
+    .gallery-item .img-placeholder {
+      width: 100%;
+      height: 210px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 60px;
+    }
+    .bg-green  { background: linear-gradient(135deg, #b7e4c7, #52b788); }
+    .bg-teal   { background: linear-gradient(135deg, #a8dadc, #457b9d); }
+    .bg-earth  { background: linear-gradient(135deg, #d4a373, #a98467); }
+    .bg-sky    { background: linear-gradient(135deg, #90e0ef, #0096c7); }
+    .bg-lime   { background: linear-gradient(135deg, #d8f3dc, #95d5b2); }
+    .bg-amber  { background: linear-gradient(135deg, #ffdd99, #f4a261); }
+    .gallery-caption {
+      padding: 10px 14px 4px;
+      font-weight: bold;
+      font-size: 15px;
+      color: #1b4332;
+    }
+    .gallery-desc {
+      padding: 0 14px 14px;
+      font-size: 13px;
+      color: #555;
+      line-height: 1.5;
+    }
+    .gallery-tag {
+      display: inline-block;
+      background: #d8f3dc;
+      color: #1b4332;
+      font-size: 11px;
+      padding: 2px 9px;
+      border-radius: 20px;
+      margin: 0 14px 12px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="logo">Eco<span>Nest</span></a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Products</a></li>
+          <li><a href="gallery.html" class="active">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>Our Gallery</h2>
+      <p>A visual tour of sustainable living — our products in action, eco-friendly home setups, and our community making green choices every day. All images below use decorative placeholders as this is a demonstration website.</p>
+    </section>
+
+    <!-- FILTER BUTTONS -->
+    <div class="gallery-filters">
+      <button class="filter-btn active">All</button>
+      <button class="filter-btn">Products</button>
+      <button class="filter-btn">Kitchen</button>
+      <button class="filter-btn">Outdoors</button>
+      <button class="filter-btn">Community</button>
+    </div>
+
+    <!-- GALLERY GRID -->
+    <div class="gallery-grid">
+
+      <div class="gallery-item">
+        <div class="img-placeholder bg-green">🌿</div>
+        <div class="gallery-caption">Bamboo Kitchen Collection</div>
+        <span class="gallery-tag">Kitchen</span>
+        <div class="gallery-desc">Our best-selling bamboo utensils and cutting boards arranged in a modern eco kitchen setup.</div>
+      </div>
+
+      <div class="gallery-item">
+        <div class="img-placeholder bg-teal">☀️</div>
+        <div class="gallery-caption">Solar Lanterns in Action</div>
+        <span class="gallery-tag">Outdoors</span>
+        <div class="gallery-desc">Solar-powered garden lanterns lighting up a backyard patio on a summer evening — zero electricity used.</div>
+      </div>
+
+      <div class="gallery-item">
+        <div class="img-placeholder bg-earth">🛒</div>
+        <div class="gallery-caption">Zero-Waste Shopping Haul</div>
+        <span class="gallery-tag">Community</span>
+        <div class="gallery-desc">A community member shares their plastic-free grocery run using EcoNest reusable bags and containers.</div>
+      </div>
+
+      <div class="gallery-item">
+        <div class="img-placeholder bg-sky">💧</div>
+        <div class="gallery-caption">Refillable Water Stations</div>
+        <span class="gallery-tag">Products</span>
+        <div class="gallery-desc">Our stainless steel water bottles and filtration systems helping reduce single-use plastic bottle waste.</div>
+      </div>
+
+      <div class="gallery-item">
+        <div class="img-placeholder bg-lime">🧼</div>
+        <div class="gallery-caption">Natural Bathroom Swap</div>
+        <span class="gallery-tag">Products</span>
+        <div class="gallery-desc">A before-and-after look at transitioning from plastic-heavy bathroom products to EcoNest's zero-waste alternatives.</div>
+      </div>
+
+      <div class="gallery-item">
+        <div class="img-placeholder bg-amber">🌻</div>
+        <div class="gallery-caption">Community Tree-Planting Drive</div>
+        <span class="gallery-tag">Community</span>
+        <div class="gallery-desc">EcoNest volunteers join local schools for a tree-planting initiative — one tree planted per order shipped.</div>
+      </div>
+
+      <div class="gallery-item">
+        <div class="img-placeholder bg-green">🍽️</div>
+        <div class="gallery-caption">Beeswax Wraps Demo</div>
+        <span class="gallery-tag">Kitchen</span>
+        <div class="gallery-desc">Step-by-step demonstration of how beeswax wraps mold around bowls and food, replacing plastic cling film.</div>
+      </div>
+
+      <div class="gallery-item">
+        <div class="img-placeholder bg-teal">♻️</div>
+        <div class="gallery-caption">Recycling Workshop 2025</div>
+        <span class="gallery-tag">Community</span>
+        <div class="gallery-desc">Participants at our annual recycling workshop learning how to properly sort and process household waste.</div>
+      </div>
+
+      <div class="gallery-item">
+        <div class="img-placeholder bg-earth">🪴</div>
+        <div class="gallery-caption">Green Office Setup</div>
+        <span class="gallery-tag">Products</span>
+        <div class="gallery-desc">One of our corporate clients shares their EcoNest-inspired office redesign with plants, recycled furniture, and LED lighting.</div>
+      </div>
+
+    </div>
+
+    <!-- IMAGE NOTES -->
+    <section style="margin-top: 40px;">
+      <h2>About Our Images</h2>
+      <p>This is a demonstration website. In a real deployment, the image placeholders above would be replaced with actual photographs stored in the <code>images/</code> folder. Proper image formats for web use include:</p>
+      <ul class="styled">
+        <li><strong>JPEG (.jpg)</strong> – Best for photographs and complex images with many colors</li>
+        <li><strong>PNG (.png)</strong> – Best for images with transparent backgrounds or sharp edges</li>
+        <li><strong>WebP (.webp)</strong> – Modern format with excellent compression and quality</li>
+        <li><strong>SVG (.svg)</strong> – Best for icons, logos, and illustrations</li>
+      </ul>
+      <p>All images should include descriptive <code>alt</code> attributes for accessibility and SEO.</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-social">
+      <a href="#">Facebook</a>
+      <a href="#">Instagram</a>
+      <a href="#">Twitter</a>
+      <a href="#">YouTube</a>
+    </div>
+    <p>&copy; 2026 EcoNest. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
